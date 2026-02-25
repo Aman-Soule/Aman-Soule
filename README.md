@@ -32,5 +32,5 @@
 ---
 
 ## 📫 Me Contacter
-- ✉️ Email : [ton.email@example.com](mailto:ton.email@example.com)
-- 🌐 LinkedIn : [Ton Profil LinkedIn](https://linkedin.com/in/tonprofil)
+- ✉️ Email : [amansoule9@gmail.com](mailto:ton.email@example.com)
+- 🌐 LinkedIn : [Aman Soule](https://linkedin.com/in/aman-soule-866181338)
