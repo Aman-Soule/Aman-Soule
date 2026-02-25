@@ -1,21 +1,36 @@
-<div class="min-h-screen bg-gradient-to-r from-gray-900 via-blue-900 to-purple-900 text-white">
-    <header class="p-6 text-center">
-        <h1 class="text-4xl font-bold tracking-widest">Aman Soule</h1>
-        <p class="mt-2 text-lg text-blue-300">Développeur Fullstack | High-Tech Enthusiast</p>
-    </header>
+# 👋 Salut, je suis Aman Soule
 
-    <section class="grid md:grid-cols-3 gap-6 p-6">
-        <!-- Carte projet -->
-        <div class="bg-gray-800 rounded-lg shadow-lg p-4 transform hover:scale-105 transition">
-            <h2 class="text-xl font-semibold">Employee-JavaFX</h2>
-            <p class="text-gray-400 mt-2">Application JavaFX avec modèles et contrôleurs.</p>
-            <a href="#" class="mt-4 inline-block bg-blue-600 px-4 py-2 rounded hover:bg-blue-500 transition">Voir le repo</a>
-        </div>
-        <!-- Autres cartes... -->
-    </section>
+💻 **Développeur Fullstack | High-Tech Enthusiast**
 
-    <footer class="p-6 text-center text-gray-400">
-        <p>&copy; 2026 - Portfolio High-Tech</p>
-    </footer>
-</div>
+---
 
+## 🚀 Mes Stats GitHub
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Aman-Soule&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aman-Soule&layout=compact&theme=radical)
+
+---
+
+## 🛠️ Technologies
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-3776AB?style=for-the-badge&logo=java&logoColor=white)
+
+---
+
+## 📂 Projets Phares
+- **Employee-JavaFX** : Application JavaFX avec modèles et contrôleurs.
+- **ERP-Facture** : Gestion de facturation en PHP.
+- **Gestion Cahier de Texte** : Application C# pour la gestion scolaire.
+
+---
+
+## 🌌 Fun Section
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400"/>
+
+---
+
+## 📫 Me Contacter
+- ✉️ Email : [ton.email@example.com](mailto:ton.email@example.com)
+- 🌐 LinkedIn : [Ton Profil LinkedIn](https://linkedin.com/in/tonprofil)
