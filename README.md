@@ -1,4 +1,4 @@
-# 👋 Salut, je suis Aman Soule
+# Aman 
 
 💻 **Développeur Fullstack | High-Tech Enthusiast**
 
